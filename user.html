@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Danh sách quản lý</h2>
+        <table border="1" style="width:100%; border-collapse: collapse;">
+            <thead>
+                <tr><th>ID</th><th>Tên</th><th>Thao tác</th></tr>
+            </thead>
+            <tbody id="dataTable"></tbody>
+        </table>
+    </div>
+    <script src="app.js"></script>
+    <script>
+        // Hiển thị dữ liệu
+        const data = getData('users');
+        const tbody = document.getElementById('dataTable');
+        data.forEach(item => {
+            tbody.innerHTML += `<tr><td>${item.id}</td><td>${item.name}</td><td>Sửa/Xóa</td></tr>`;
+        });
+    </script>
+</body>
+</html>
