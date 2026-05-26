@@ -1,5 +1,20 @@
-body { font-family: 'Segoe UI', sans-serif; background: #f4f7f6; padding: 20px; }
-.container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-.form-group { margin-bottom: 15px; }
-input, select { width: 100%; padding: 8px; margin-top: 5px; }
-button { padding: 10px 15px; background: #28a745; color: white; border: none; cursor: pointer; }
+.card {
+    /* Màu nền trong suốt với độ mờ */
+    background: rgba(255, 255, 255, 0.1); 
+    
+    /* Hiệu ứng làm mờ lớp kính */
+    backdrop-filter: blur(15px); 
+    -webkit-backdrop-filter: blur(15px);
+    
+    /* Đường viền mỏng sáng màu để làm nổi bật cạnh */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    
+    /* Bo góc mềm mại */
+    border-radius: 20px;
+    
+    /* Đổ bóng sâu để tạo chiều sâu */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    
+    padding: 30px;
+    color: white;
+}
